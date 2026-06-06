@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef } from "react";
+import { Analytics } from "@vercel/analytics/react";
 
 function FollowMouse() {
   const [enabled, setEnabled] = useState(false);
@@ -191,6 +192,7 @@ function App() {
   return (
     <main>
       <FollowMouse />
+      <Analytics />
     </main>
   );
 }
