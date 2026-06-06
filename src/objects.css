@@ -1,0 +1,102 @@
+.wall-container {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.wall-container > div {
+  position: absolute;
+  background-color: #00f3ff;
+  box-shadow:
+    0 0 10px #00f3ff,
+    0 0 20px #00f3ff;
+  border-radius: 4px;
+  transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  pointer-events: auto;
+}
+
+.wall-1 {
+  top: 15vh;
+  left: 0;
+  width: 99vw;
+  height: 2vh;
+}
+
+.wall-2 {
+  top: 30vh;
+  right: 0;
+  width: 45vw;
+  height: 2vh;
+}
+
+.wall-3 {
+  top: 65vh;
+  left: 0;
+  width: 64vw;
+  height: 2vh;
+}
+
+.wall-4 {
+  top: 20vh;
+  left: 65vw;
+  width: 2vw;
+  height: 75vh;
+}
+
+.stage-1 .wall-1 {
+  top: 0vh;
+  left: 35vw;
+  width: 4vw;
+  height: 60vh;
+}
+
+.stage-1 .wall-2 {
+  top: 20vh;
+  left: 50vw;
+  width: 20vw;
+  height: 79vh;
+}
+
+.stage-1 .wall-3 {
+  top: 0;
+  left: 75vw;
+  width: 2vw;
+  height: 75vh;
+}
+
+.stage-1 .wall-4 {
+  top: 35vh;
+  left: 1vw;
+  width: 50vw;
+  height: 2vh;
+}
+
+.stage-2 .wall-1 {
+  top: 10vh;
+  left: 0;
+  width: 30vw;
+  height: 2vh;
+}
+
+.stage-2 .wall-2 {
+  top: 35vh;
+  left: 40vw;
+  width: 30vw;
+  height: 2vh;
+}
+
+.stage-2 .wall-3 {
+  top: 60vh;
+  left: 15vw;
+  width: 35vw;
+  height: 2vh;
+}
+
+.stage-2 .wall-4 {
+  top: 5vh;
+  left: 45vw;
+  width: 2vw;
+  height: 80vh;
+}
